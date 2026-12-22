@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 100" width="980" height="100" role="img" aria-label="Processing Pipeline">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#000000"/>
+    </marker>
+    <style>
+      .box { fill: #f2f2f2; stroke: #000000; stroke-width: 1.5; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0072B2; text-anchor: middle; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #000000; text-anchor: middle; }
+      .edge { stroke: #000000; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="980" height="100" rx="8" fill="#ffffff"/>
+
+  <!-- 01 Extracting -->
+  <rect class="box" x="12" y="11" width="136" height="78" rx="8"/>
+  <text class="num" x="80" y="34">01</text>
+  <text class="lbl" x="80" y="59">Extracting</text>
+
+  <line class="edge" x1="148" y1="50" x2="173" y2="50"/>
+
+  <!-- 02 Preprocessing -->
+  <rect class="box" x="176" y="11" width="136" height="78" rx="8"/>
+  <text class="num" x="244" y="34">02</text>
+  <text class="lbl" x="244" y="59">Preprocessing</text>
+
+  <line class="edge" x1="312" y1="50" x2="337" y2="50"/>
+
+  <!-- 03 Marker Validation -->
+  <rect class="box" x="340" y="11" width="136" height="78" rx="8"/>
+  <text class="num" x="408" y="32">03</text>
+  <text class="lbl" x="408" y="53">Marker</text>
+  <text class="lbl" x="408" y="71">Validation</text>
+
+  <line class="edge" x1="476" y1="50" x2="501" y2="50"/>
+
+  <!-- 04 Auto Segmentation -->
+  <rect class="box" x="504" y="11" width="136" height="78" rx="8"/>
+  <text class="num" x="572" y="32">04</text>
+  <text class="lbl" x="572" y="53">Auto</text>
+  <text class="lbl" x="572" y="71">Segmentation</text>
+
+  <line class="edge" x1="640" y1="50" x2="665" y2="50"/>
+
+  <!-- 05 Manual Segmentation -->
+  <rect class="box" x="668" y="11" width="136" height="78" rx="8"/>
+  <text class="num" x="736" y="32">05</text>
+  <text class="lbl" x="736" y="53">Manual</text>
+  <text class="lbl" x="736" y="71">Segmentation</text>
+
+  <line class="edge" x1="804" y1="50" x2="829" y2="50"/>
+
+  <!-- 06 Postprocessing -->
+  <rect class="box" x="832" y="11" width="136" height="78" rx="8"/>
+  <text class="num" x="900" y="34">06</text>
+  <text class="lbl" x="900" y="59">Postprocessing</text>
+</svg>

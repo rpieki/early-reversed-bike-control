@@ -1,0 +1,13 @@
+01_extracting/ezc3d/
+
+data/
+07_analysis/
+
+.venv/
+.vscode/
+__pycache__/
+*.asv
+*.autosave
+*.m~
+*.mat
+.DS_Store
